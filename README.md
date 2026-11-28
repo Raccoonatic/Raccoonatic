@@ -6,7 +6,7 @@
 
 - 🔭 I’m currently working on the **infrastructure for an online newsroom system**
 
-- 🌱 I’m currently learning **C, C++, Python, How to be a better human and Process Automation**
+- 🌱 I’m currently learning **C, C++, Python, Typescript, How to be a better human and Process Automation**
 
 - 📫 How to reach me: Preferably via email (**[ljtorcate@gmail.com](mailto:ljtorcate@gmail.com)**). *But my socials are at the bottom of the page*
 
